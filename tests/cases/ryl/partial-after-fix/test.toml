@@ -4,7 +4,7 @@ exit = 1
 stderr = '''
 [ryl]
 warning: bare `ryl <paths>` is deprecated; use `ryl check <paths>` instead
-warning: .github/config/.yamllint.yml: yamllint YAML config is deprecated; run `ryl --migrate-configs --migrate-write --migrate-delete-old --migrate-root <REPO>/.github/config/.yamllint.yml` with ryl 0.29.0 or later and pass the TOML it writes to `-c`
+warning: .github/config/.yamllint.yml: yamllint YAML config is deprecated; run `ryl --migrate-configs --migrate-write --migrate-delete-old --migrate-root <REPO>/.github/config/.yamllint.yml` with ryl 0.30.0 or later and pass the TOML it writes to `-c`
 <REPO>/broken.yml:1:8 skipped by --fix: syntax error: unclosed bracket '[' (syntax)
 <REPO>/broken.yml
   1:8       error    syntax error: unclosed bracket '[' (syntax)

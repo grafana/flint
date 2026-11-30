@@ -1529,11 +1529,24 @@ fn normalize_tool_versions(s: &str) -> String {
         "found stale markdownlint-era snapshot output; update the fixture instead of normalizing it"
     );
     let re = Regex::new(r"https://rust-lang\.github\.io/rust-clippy/rust-\d+\.\d+\.\d+/").unwrap();
-    re.replace_all(
-        &s,
-        "https://rust-lang.github.io/rust-clippy/rust-<VERSION>/",
-    )
-    .into_owned()
+    let s = re
+        .replace_all(
+            &s,
+            "https://rust-lang.github.io/rust-clippy/rust-<VERSION>/",
+        )
+        .into_owned();
+    let re = Regex::new(r"with ryl \d+\.\d+\.\d+ or later").unwrap();
+    re.replace_all(&s, "with ryl <VERSION> or later")
+        .into_owned()
+}
+
+#[test]
+fn normalize_tool_versions_normalizes_ryl_migration_version() {
+    let input = "use this with ryl 0.30.0 or later and pass the TOML it writes to `-c`\n";
+    assert_eq!(
+        normalize_tool_versions(input),
+        "use this with ryl <VERSION> or later and pass the TOML it writes to `-c`\n"
+    );
 }
 
 /// Cargo may emit multiple "could not compile" summary lines in either order

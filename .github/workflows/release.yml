@@ -32,35 +32,35 @@ jobs:
         include:
           - target: x86_64-unknown-linux-gnu
             runner: ubuntu-24.04
-            mise_version: v2026.12.5
-            mise_sha256: 144e9d71401f86e975375a1b466e8ee419f2e0c3f7a5d5d217e436545e1cc624
+            mise_version: v2026.12.20
+            mise_sha256: 8136a942406dbe008a5766ee59b796b043ea309aa2836b21b6c0c31eb3fd1144
           - target: x86_64-unknown-linux-musl
             runner: ubuntu-24.04
             build-tool: cross
-            mise_version: v2026.12.5
-            mise_sha256: 144e9d71401f86e975375a1b466e8ee419f2e0c3f7a5d5d217e436545e1cc624
+            mise_version: v2026.12.20
+            mise_sha256: 8136a942406dbe008a5766ee59b796b043ea309aa2836b21b6c0c31eb3fd1144
           - target: aarch64-unknown-linux-gnu
             runner: ubuntu-24.04
             build-tool: cross
-            mise_version: v2026.12.5
-            mise_sha256: 144e9d71401f86e975375a1b466e8ee419f2e0c3f7a5d5d217e436545e1cc624
+            mise_version: v2026.12.20
+            mise_sha256: 8136a942406dbe008a5766ee59b796b043ea309aa2836b21b6c0c31eb3fd1144
           - target: aarch64-unknown-linux-musl
             runner: ubuntu-24.04
             build-tool: cross
-            mise_version: v2026.12.5
-            mise_sha256: 144e9d71401f86e975375a1b466e8ee419f2e0c3f7a5d5d217e436545e1cc624
+            mise_version: v2026.12.20
+            mise_sha256: 8136a942406dbe008a5766ee59b796b043ea309aa2836b21b6c0c31eb3fd1144
           - target: x86_64-apple-darwin
             runner: macos-15-intel
-            mise_version: v2026.12.5
-            mise_sha256: 582f71aeba34add163cb8be19e62bc5400ce9cf41ce4b12bee6fec106ebba4e2
+            mise_version: v2026.12.20
+            mise_sha256: 6b8ef072434eb56a7aa19c493f4d5ce85e4f741d92e70a4569741fff9b30f34c
           - target: aarch64-apple-darwin
             runner: macos-latest
-            mise_version: v2026.12.5
-            mise_sha256: 77e95271456565d59bd4139a1f8a685ff6edce658e65255c96c2c5d17db4ca03
+            mise_version: v2026.12.20
+            mise_sha256: 2182e6c19e9f812430e3e28f7e36c5b68e988c5313de5eaa6bcf37383a08d7f8
           - target: x86_64-pc-windows-msvc
             runner: windows-latest
-            mise_version: v2026.12.5
-            mise_sha256: 863c093c7b136e81cd2a47da85e9fbddc8e86c9fbb041b7985d8e9c660dffd3c
+            mise_version: v2026.12.20
+            mise_sha256: 0ead36f0956edb2f9a8fe593aa6eac4d1ceccf893ac3028c09848c5f20629238
 
     steps:
       - name: Checkout code
